@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    z-index: 10;
+}
+
+h1 {
+    color: #e63946;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.gallery img {
+    width: 31%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.08);
+}
+
+.message {
+    color: #333;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #e63946;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(230, 57, 70, 0.3);
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #d62828;
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+}
+
+#hiddenMessage {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #ffe5ec;
+    border-radius: 12px;
+    color: #c9184a;
+    font-weight: bold;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Animación de lluvia de corazones */
+.heart {
+    position: fixed;
+    top: -10vh;
+    font-size: 1.5rem;
+    user-select: none;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(105vh) rotate(360deg);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
